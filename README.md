@@ -2,6 +2,8 @@
 
 A modern, production-grade e-commerce checkout interface built with React, TypeScript, and Vite. This application demonstrates state machine-driven architecture for managing complex multi-step workflows with seamless animations and comprehensive order management.
 
+**[🚀 Live Demo](https://state-machine-driven-ui.vercel.app/)**
+
 ## Overview
 
 Parallel is a luxury goods checkout platform featuring:
