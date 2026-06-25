@@ -1,0 +1,6 @@
+{
+  "name": "Minimalist Checkout",
+  "description": "A premium, minimalist black-and-white checkout application inspired by Apple, Notion, and Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
